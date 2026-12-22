@@ -1,0 +1,4 @@
+ignoreScripts: true
+minimumReleaseAge: 1440
+autoInstallPeers: true
+nodeLinker: hoisted
